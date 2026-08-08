@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" width="700" height="260">
+  <defs>
+    <linearGradient id="codeBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#010409;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <rect width="700" height="260" fill="url(#codeBg)" rx="10"/>
+
+  <rect x="15" y="15" width="670" height="230" fill="#0d1117" stroke="#21262d" stroke-width="1" rx="8"/>
+
+  <rect x="15" y="15" width="670" height="28" fill="#161b22" rx="8"/>
+  <rect x="15" y="37" width="670" height="8" fill="#161b22"/>
+  <circle cx="38" cy="29" r="4" fill="#ff5f57"/>
+  <circle cx="52" cy="29" r="4" fill="#febc2e"/>
+  <circle cx="66" cy="29" r="4" fill="#28c840"/>
+
+  <text x="38" y="70" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#8b949e">// Building the future, one commit at a time</text>
+
+  <text x="38" y="100" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#ff7b72">const</text>
+  <text x="82" y="100" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#79c0ff">developer</text>
+  <text x="148" y="100" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#e6edf3">= {'</text>
+
+  <text x="55" y="130" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#79c0ff">name</text>
+  <text x="100" y="130" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#e6edf3">: </text>
+  <text x="115" y="130" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff" opacity="0">
+    "Hariraj K",
+    <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="0.4s"/>
+  </text>
+
+  <text x="55" y="155" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#79c0ff">role</text>
+  <text x="100" y="155" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#e6edf3">: </text>
+  <text x="115" y="155" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff" opacity="0">
+    "Software Engineer",
+    <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="1.0s"/>
+  </text>
+
+  <text x="55" y="180" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#79c0ff">stack</text>
+  <text x="100" y="180" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#e6edf3" opacity="0">
+    : [
+    <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="1.6s"/>
+  </text>
+
+  <text x="70" y="205" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff" opacity="0">
+    "Java",
+    <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="2.2s"/>
+  </text>
+  <text x="130" y="205" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff" opacity="0">
+    "Python",
+    <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="2.2s"/>
+  </text>
+  <text x="200" y="205" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff" opacity="0">
+    "React",
+    <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="2.2s"/>
+  </text>
+
+  <text x="70" y="228" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff" opacity="0">
+    "Node.js",
+    <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="2.8s"/>
+  </text>
+  <text x="145" y="228" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff" opacity="0">
+    "Spring Boot",
+    <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="2.8s"/>
+  </text>
+  <text x="240" y="228" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#a5d6ff" opacity="0">
+    "AI/ML"
+    <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="2.8s"/>
+  </text>
+
+  <text x="55" y="248" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#e6edf3" opacity="0">
+    ];
+    <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="3.4s"/>
+  </text>
+
+  <rect x="270" y="216" width="7" height="13" fill="#58a6ff" opacity="0">
+    <animate attributeName="opacity" values="0;1;0" dur="0.8s" repeatCount="indefinite" begin="4.2s"/>
+  </rect>
+
+  <line x1="38" y1="258" x2="662" y2="258" stroke="#21262d" stroke-width="1"/>
+
+  <text x="350" y="278" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="10" fill="#484f58" text-anchor="middle">Hhari1234 · CodeForge AI · AI Code Reviewer · HouseHunt</text>
+</svg>

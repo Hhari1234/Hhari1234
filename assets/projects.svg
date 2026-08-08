@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" width="700" height="480">
+  <defs>
+    <linearGradient id="projBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#010409;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cardBorder1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#bc8cff;stop-opacity:0.1" />
+    </linearGradient>
+    <linearGradient id="cardBorder2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3fb950;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0.1" />
+    </linearGradient>
+    <linearGradient id="cardBorder3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d29922;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#bc8cff;stop-opacity:0.1" />
+    </linearGradient>
+  </defs>
+
+  <rect width="700" height="480" fill="url(#projBg)" rx="12"/>
+
+  <rect x="15" y="15" width="670" height="450" fill="none" stroke="#21262d" stroke-width="1" rx="8"/>
+
+  <text x="350" y="55" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="20" font-weight="600" fill="#e6edf3" text-anchor="middle">Featured Projects</text>
+
+  <line x1="280" y1="72" x2="420" y2="72" stroke="#58a6ff" stroke-width="1" opacity="0.5">
+    <animate attributeName="opacity" values="0.2;0.6;0.2" dur="3s" repeatCount="indefinite"/>
+  </line>
+
+  <rect x="30" y="95" width="200" height="170" fill="#0d1117" stroke="url(#cardBorder1)" stroke-width="1" rx="8"/>
+  <rect x="30" y="95" width="200" height="28" fill="#161b22" rx="8"/>
+  <rect x="30" y="115" width="200" height="8" fill="#161b22"/>
+  <circle cx="46" cy="109" r="2.5" fill="#58a6ff"/>
+  <text x="65" y="112" font-family="'Fira Code', 'Courier New', monospace" font-size="11" fill="#e6edf3">AI Code Reviewer</text>
+  <text x="42" y="148" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="11" fill="#8b949e">AI-powered code review agent built on PR-Agent with Google Gemini integration.</text>
+  <text x="42" y="182" font-family="'Fira Code', 'Courier New', monospace" font-size="10" fill="#3fb950">Python • PR-Agent • LiteLLM</text>
+  <text x="42" y="200" font-family="'Fira Code', 'Courier New', monospace" font-size="10" fill="#79c0ff">GitHub REST API • Gemini</text>
+  <rect x="42" y="230" width="176" height="20" fill="#58a6ff" opacity="0.1" stroke="#58a6ff" stroke-width="1" rx="3"/>
+  <text x="130" y="244" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="10" fill="#58a6ff" text-anchor="middle">View Project →</text>
+
+  <rect x="250" y="95" width="200" height="170" fill="#0d1117" stroke="url(#cardBorder2)" stroke-width="1" rx="8"/>
+  <rect x="250" y="95" width="200" height="28" fill="#161b22" rx="8"/>
+  <rect x="250" y="115" width="200" height="8" fill="#161b22"/>
+  <circle cx="266" cy="109" r="2.5" fill="#3fb950"/>
+  <text x="285" y="112" font-family="'Fira Code', 'Courier New', monospace" font-size="11" fill="#e6edf3">CodeForge AI</text>
+  <text x="262" y="148" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="11" fill="#8b949e">Production-grade AI Developer Platform with unified dashboard for AI tools.</text>
+  <text x="262" y="182" font-family="'Fira Code', 'Courier New', monospace" font-size="10" fill="#3fb950">React • TypeScript • FastAPI</text>
+  <text x="262" y="200" font-family="'Fira Code', 'Courier New', monospace" font-size="10" fill="#79c0ff">SQLite • ChromaDB • OpenRouter</text>
+  <rect x="262" y="230" width="176" height="20" fill="#3fb950" opacity="0.1" stroke="#3fb950" stroke-width="1" rx="3"/>
+  <text x="350" y="244" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="10" fill="#3fb950" text-anchor="middle">View Project →</text>
+
+  <rect x="470" y="95" width="200" height="170" fill="#0d1117" stroke="url(#cardBorder3)" stroke-width="1" rx="8"/>
+  <rect x="470" y="95" width="200" height="28" fill="#161b22" rx="8"/>
+  <rect x="470" y="115" width="200" height="8" fill="#161b22"/>
+  <circle cx="486" cy="109" r="2.5" fill="#d29922"/>
+  <text x="505" y="112" font-family="'Fira Code', 'Courier New', monospace" font-size="11" fill="#e6edf3">HouseHunt</text>
+  <text x="482" y="148" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="11" fill="#8b949e">MERN stack rental and property listing platform with modern architecture.</text>
+  <text x="482" y="182" font-family="'Fira Code', 'Courier New', monospace" font-size="10" fill="#3fb950">MongoDB • Express.js</text>
+  <text x="482" y="200" font-family="'Fira Code', 'Courier New', monospace" font-size="10" fill="#79c0ff">React.js • Node.js</text>
+  <rect x="482" y="230" width="176" height="20" fill="#d29922" opacity="0.1" stroke="#d29922" stroke-width="1" rx="3"/>
+  <text x="570" y="244" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="10" fill="#d29922" text-anchor="middle">View Project →</text>
+
+  <text x="350" y="310" font-family="'Fira Code', 'Courier New', monospace" font-size="12" fill="#484f58" text-anchor="middle">Each project solves real problems with modern technology.</text>
+
+  <line x1="30" y1="400" x2="670" y2="400" stroke="#21262d" stroke-width="1"/>
+
+  <text x="350" y="430" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="10" fill="#484f58" text-anchor="middle">github.com/Hhari1234</text>
+
+  <circle cx="320" cy="85" r="1.5" fill="#58a6ff">
+    <animate attributeName="opacity" values="0.3;0.7;0.3" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="350" cy="85" r="1.5" fill="#bc8cff">
+    <animate attributeName="opacity" values="0.3;0.7;0.3" dur="3s" repeatCount="indefinite" begin="1s"/>
+  </circle>
+  <circle cx="380" cy="85" r="1.5" fill="#3fb950">
+    <animate attributeName="opacity" values="0.3;0.7;0.3" dur="3s" repeatCount="indefinite" begin="2s"/>
+  </circle>
+</svg>
