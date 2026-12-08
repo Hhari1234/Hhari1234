@@ -5,7 +5,7 @@
 <a href="https://github.com/Hhari1234"><img src="https://img.shields.io/badge/GitHub-Hhari1234-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
 <a href="https://leetcode.com/u/user5995nL/"><img src="https://img.shields.io/badge/LeetCode-user5995nL-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
 <a href="https://www.linkedin.com/in/hariraj-k-63735b261/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
-<a href="https://hariraj-portfolio-3hvj.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=vercel" alt="Portfolio"/></a>
+<a href="https://hariraj-portfolio-1.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=vercel" alt="Portfolio"/></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+reliable+software+and+automation;Java+%7C+Python+%7C+React+%7C+Spring+Boot;CI%2FCD+%7C+Docker+%7C+Linux+%7C+Cloud;Turning+ideas+into+working+software" alt="Typing introduction" />
 
@@ -146,7 +146,7 @@ Practising algorithms, data structures and coding interview problems.
 <div align="center">
 
 <a href="https://www.linkedin.com/in/hariraj-k-63735b261/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://hariraj-portfolio-3hvj.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://hariraj-portfolio-1.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://github.com/Hhari1234"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://leetcode.com/u/user5995nL/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
 
