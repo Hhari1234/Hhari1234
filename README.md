@@ -39,11 +39,11 @@ I'm **Hariraj K**, a Software Engineering graduate from **VIT Vellore** interest
 
 **Databases & Data**
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,redis" alt="MySQL, MongoDB, PostgreSQL and Redis"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" alt="MySQL, MongoDB, PostgreSQL and Redis"/>
 
 **DevOps, Cloud & Engineering Tools**
 
-<img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions,linux,bash,git,github,aws,terraform,kubernetes" alt="Docker, Jenkins, GitHub Actions, Linux, Bash, Git, GitHub, AWS, Terraform and Kubernetes"/>
+<img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions,linux,bash,git,github,terraform,kubernetes" alt="Docker, Jenkins, GitHub Actions, Linux, Bash, Git, GitHub, AWS, Terraform and Kubernetes"/>
 
 **Testing & Quality**
 
@@ -51,7 +51,7 @@ I'm **Hariraj K**, a Software Engineering graduate from **VIT Vellore** interest
 <img src="https://img.shields.io/badge/PyTest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="PyTest"/>
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white" alt="Playwright"/>
 <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white" alt="Selenium"/>
-<img src="https://img.shields.io/badge/JaCoCo- coverage- orange?style=flat" alt="JaCoCo"/>
+<img src="https://img.shields.io/badge/JaCoCo-Coverage-orange?style=flat" alt="JaCoCo"/>
 
 </div>
 
