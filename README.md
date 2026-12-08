@@ -43,6 +43,18 @@ Software Engineer focused on building reliable full-stack applications, scalable
 ### Testing
 ![Testing](https://skillicons.dev/icons?i=selenium,playwright,pytest)
 
+## LeetCode
+
+<div align="center">
+  <a href="https://leetcode.com/u/user5995nL/">
+    <img src="https://img.shields.io/badge/LeetCode-View%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="View my LeetCode profile" />
+  </a>
+</div>
+
+Practice problem solving, data structures, algorithms, and coding interview patterns on LeetCode.
+
+**Profile:** https://leetcode.com/u/user5995nL/
+
 ## GitHub Statistics
 
 <div align="center">
